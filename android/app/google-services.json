@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "717304181298",
+    "project_id": "flutterbonus2130234",
+    "storage_bucket": "flutterbonus2130234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717304181298:android:00cf4f57079ec104b2422b",
+        "android_client_info": {
+          "package_name": "com.example.flutter_bonus_assignment_maidul_islam_miraj_2130234"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQOuOndo0uXnbk5Haf3GebEHqVzBBXfXM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
